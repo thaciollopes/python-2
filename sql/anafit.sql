@@ -49,9 +49,18 @@ WHERE cpf = 12345678901
 DELETE FROM cliente
 WHERE cpf= 12345678901;
 
+--Deletando com esse uptade - e um possivel erro
+UPDATE cliente
+SET peso = 70.00;
+
+
+delete FROM clientes
+WHERE cpf = 23456789012;
+
 --Deletando a tabela cliente 
 DROP TABLE cliente
 
 --deletando a tabela
 
-DROP DATABASE anafi
+DROP DATABASE anafit
+
